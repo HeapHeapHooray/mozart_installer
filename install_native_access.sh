@@ -120,7 +120,7 @@ cp "${NATIVE_ACCESS_BAT}" "${PREFIX_PATH}/launch_native_access.bat"
 echo -e "${BLUE}Registering and exporting Native Access...${NC}"
 ICON_PATH="${PREFIX_PATH}/drive_c/native_access_icon.ico"
 cheapwine extract_icon "C:\Program Files\Native Instruments\Native Access\Native Access.exe" "${ICON_PATH}" || true
-cheapwine add "Native Access" "C:\launch_native_access.bat" --icon "${ICON_PATH}" || true
+cheapwine add "Native Access" "C:\launch_native_access.bat" --icon "${ICON_PATH}" --uri-scheme "native-access" || true
 cheapwine export "Native Access" || true
 
 echo -e "\n${GREEN}=== Native Access downloaded, installed, and exported successfully! ===${NC}"
