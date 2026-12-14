@@ -107,6 +107,17 @@ Downloads the **ACE Studio** Windows installer (`.exe`) via Mozart Downloader, i
 ./install_ace.sh /path/to/ace_installer.exe
 ```
 
+### 9. ScaleRemapper (`install_scale_remapper.sh`)
+Downloads the latest **ScaleRemapper** Windows MIDI plugin package (`ScaleRemapper_windows.7z`) via Mozart Downloader, extracts it with `7z`, and moves `ScaleRemapper.vst3` into the Wine prefix's VST3 plugin directory (`drive_c/Program Files/Common Files/VST3`).
+
+```bash
+# Install using default download path (/tmp/ScaleRemapper_windows.7z)
+./install_scale_remapper.sh
+
+# Or install from/to a specific archive path
+./install_scale_remapper.sh /path/to/ScaleRemapper_windows.7z
+```
+
 ---
 
 ## ⚡ Features
